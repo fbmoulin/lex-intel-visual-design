@@ -28,6 +28,8 @@ updates:
         update-types: ["version-update:semver-major"]
       - dependency-name: "*"
         update-types: ["version-update:semver-major"]
+      # pnpm.patchedDependencies pins wouter@3.7.1; Dependabot cannot update a patched package.
+      - dependency-name: "wouter"
 
   # Enable version updates for GitHub Actions
   - package-ecosystem: "github-actions"
